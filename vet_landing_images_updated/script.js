@@ -45,7 +45,7 @@ document.querySelector('#contactForm')?.addEventListener('submit', event => {
   const name = document.querySelector('#name').value.trim();
   const email = document.querySelector('#email').value.trim();
   const message = document.querySelector('#message').value.trim();
-  const phone = '5500000000000'; // substitua pelo telefone real, com código do país e DDD
+  const phone = '5582996355177'; // substitua pelo telefone real, com código do país e DDD
   const text = `Olá! Meu nome é ${name}. E-mail: ${email}. ${message}`;
   window.open(`https://wa.me/${phone}?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
 });
