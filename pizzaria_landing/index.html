@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pizza artesanal, massa de longa fermentação e sabores irresistíveis. Peça sua pizza em Arapiraca.">
+  <title>Pizzaria — Sabor artesanal em Arapiraca</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a href="#" class="logo"><span class="logo-mark">✦</span> PIZZARIA<span class="logo-dot">.</span></a>
+    <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a href="#menu">Cardápio</a><a href="#combo">Promoções</a><a href="#local">Como chegar</a>
+      <a class="nav-cta" href="#" data-whatsapp="Olá! Gostaria de fazer um pedido.">Pedir agora ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow"><span></span> FEITA COM PAIXÃO, ASSADA NO FOGO</p>
+        <h1>Uma pizza de verdade.<br><em>Um sabor inesquecível.</em></h1>
+        <p class="hero-text">Massa artesanal, ingredientes selecionados e aquele queijo que estica. O sabor que Arapiraca merece, na sua porta.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#" data-whatsapp="Olá! Quero pedir uma pizza 🍕">◉ Pedir pelo WhatsApp</a>
+          <a class="btn btn-outline" href="#menu">Explorar cardápio ↓</a>
+        </div>
+        <div class="hero-meta"><div class="stars">★★★★★</div><span><strong>4.9/5</strong> · Quem prova, recomenda</span></div>
+      </div>
+      <div class="hero-image-wrap">
+        <div class="hero-image"></div>
+        <div class="hero-badge"><strong>48h</strong><span>de fermentação<br>natural</span></div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <div class="trust-item"><span class="trust-icon">♨</span><div><strong>Forno quente</strong><small>Assada no ponto perfeito</small></div></div>
+      <div class="trust-item"><span class="trust-icon">⌁</span><div><strong>Entrega ágil</strong><small>Em Arapiraca e região</small></div></div>
+      <div class="trust-item"><span class="trust-icon">✧</span><div><strong>Massa artesanal</strong><small>Fermentação de 48 horas</small></div></div>
+    </section>
+
+    <section class="menu-section section" id="menu">
+      <div class="section-heading">
+        <p class="eyebrow">ESCOLHA SEU SABOR</p><h2>O cardápio que dá<br><em>água na boca.</em></h2>
+        <p>Feita na hora, com carinho em cada detalhe.</p>
+      </div>
+      <div class="filters" role="tablist" aria-label="Categorias do cardápio">
+        <button class="filter active" data-category="Todas">Todas</button>
+        <button class="filter" data-category="Mais pedidas">Mais pedidas</button>
+        <button class="filter" data-category="Tradicionais">Tradicionais</button>
+        <button class="filter" data-category="Especiais">Especiais</button>
+        <button class="filter" data-category="Doces">Doces</button>
+        <button class="filter" data-category="Bebidas">Bebidas</button>
+      </div>
+      <div class="menu-grid" id="menu-grid"></div>
+    </section>
+
+    <section class="combo-section section" id="combo">
+      <div class="combo-photo"></div>
+      <div class="combo-content">
+        <p class="eyebrow">A PEDIDA DA NOITE</p><h2>Família reunida.<br><em>Pizza na mesa.</em></h2>
+        <p>Uma pizza grande, uma broto doce e refrigerante de 2 litros. O combo perfeito para compartilhar bons momentos.</p>
+        <div class="combo-price"><span>Combo Família</span><strong>R$ 79,90</strong></div>
+        <a href="#" class="btn btn-primary" data-whatsapp="Olá! Quero pedir o Combo Família (pizza grande + broto doce + refrigerante 2L) por R$ 79,90.">Quero meu combo ↗</a>
+        <small class="fine-print">*Preço ilustrativo. Consulte disponibilidade.</small>
+      </div>
+    </section>
+
+    <section class="salon section">
+      <div class="salon-image"></div>
+      <div class="salon-content">
+        <p class="eyebrow">UM LUGAR PARA COMPARTILHAR</p>
+        <h2>Mais que pizza.<br><em>Momentos especiais.</em></h2>
+        <p>Nosso salão é o convite para desacelerar, reunir quem você ama e aproveitar uma pizza feita com cuidado. Ambiente climatizado, acolhedor e pronto para sua família ou comemoração.</p>
+        <a class="btn btn-outline dark-outline" href="#" data-whatsapp="Olá! Gostaria de reservar uma mesa ou organizar um aniversário.">Reservar mesa / aniversário ↗</a>
+      </div>
+    </section>
+
+    <section class="reviews section">
+      <div class="section-heading"><p class="eyebrow">QUEM EXPERIMENTA, CONTA</p><h2>Nosso melhor ingrediente<br><em>é você.</em></h2></div>
+      <div class="review-grid">
+        <article class="review"><div class="stars">★★★★★</div><p>“Recheio caprichado de verdade! A massa é leve e chegou quentinha. Já virou minha pizzaria favorita.”</p><span>— Marina S. <small>· Arapiraca</small></span></article>
+        <article class="review"><div class="stars">★★★★★</div><p>“Pedi num sábado e fiquei surpreso com a rapidez. Atendimento ótimo e pizza deliciosa.”</p><span>— João R. <small>· Arapiraca</small></span></article>
+        <article class="review"><div class="stars">★★★★★</div><p>“A de carne de sol é sensacional! O ambiente também é muito agradável para ir com a família.”</p><span>— Camila A. <small>· Arapiraca</small></span></article>
+      </div>
+      <p class="reviews-note">Depoimentos demonstrativos · Nota ilustrativa de 4,9/5</p>
+    </section>
+
+    <section class="location section" id="local">
+      <div class="location-content">
+        <p class="eyebrow">VENHA NOS VISITAR</p><h2>Pizza boa tem<br><em>endereço certo.</em></h2>
+        <p><strong>📍 Bairro Brasília — Arapiraca, AL</strong><br>Rua e número a confirmar</p>
+        <p><strong>🕒 Terça a domingo</strong><br>18h às 23h30</p>
+        <p><strong>💳 Pagamento</strong><br>Pix · Crédito · Débito · Dinheiro</p>
+        <a class="btn btn-primary" href="#" data-whatsapp="Olá! Gostaria de saber o endereço exato da pizzaria.">Fale conosco ↗</a>
+      </div>
+      <div class="map-placeholder"><div class="map-inner"><span class="map-pin">⌖</span><h3>Estamos em Arapiraca</h3><p>Mapa será atualizado com o endereço correto.</p><a href="https://maps.google.com/?q=Arapiraca+Alagoas" target="_blank" rel="noopener">Abrir no Google Maps ↗</a></div></div>
+    </section>
+  </main>
+
+  <footer class="footer"><a href="#" class="logo">✦ PIZZARIA<span class="logo-dot">.</span></a><p>Feita com paixão. Compartilhada com alegria.</p><small>© <span id="year"></span> Pizzaria · Arapiraca, AL</small></footer>
+  <a class="floating-whatsapp" href="#" data-whatsapp="Olá! Quero fazer um pedido 🍕" aria-label="Fazer pedido pelo WhatsApp">◉ <span>Peça pelo WhatsApp</span></a>
+  <script src="script.js"></script>
+</body>
+</html>
