@@ -1,0 +1,25 @@
+MOVIFISIO — LANDING PAGE DE FISIOTERAPIA DOMICILIAR
+
+ESTRUTURA
+- index.html: estrutura e conteúdo da página
+- style.css: estilos, layout e responsividade
+- script.js: interações, animações e formulário para WhatsApp
+
+COMO USAR
+1. Extraia todos os arquivos mantendo-os na mesma pasta.
+2. Abra index.html no navegador ou publique a pasta em sua hospedagem.
+3. No início de script.js, altere CLINICA.whatsapp para o número real do profissional (código do país + DDD + número, somente dígitos).
+4. No index.html, atualize nome, CREFITO, área de cobertura, horários, métricas e depoimentos demonstrativos.
+5. Revise os tratamentos oferecidos e mantenha apenas os serviços que o profissional realmente realiza em domicílio.
+
+IMAGENS
+As imagens são carregadas por URLs do Unsplash e precisam de internet. Não estão armazenadas localmente neste ZIP.
+
+PERSONALIZAÇÃO IMPORTANTE
+- Confirme a cidade e os bairros atendidos antes de publicar.
+- Os números e depoimentos são demonstrativos: substitua por dados reais e autorizados ou remova.
+- O endereço residencial do paciente é solicitado apenas no primeiro contato pelo WhatsApp; o formulário pede somente bairro/região para verificar cobertura.
+- Confirme que cada especialidade e recurso listado corresponde ao serviço real do fisioterapeuta.
+
+WHATSAPP
+O formulário monta uma mensagem com região de desconforto, tempo dos sintomas, bairro/região e turno preferido.

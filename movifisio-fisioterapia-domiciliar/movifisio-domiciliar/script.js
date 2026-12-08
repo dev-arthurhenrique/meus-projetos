@@ -5,7 +5,7 @@
        Exemplo: 5582999999999
     ========================================================== */
     const CLINICA = {
-      whatsapp: "5582996355177"
+      whatsapp: "5582999999999"
     };
 
     // Cria links wa.me com mensagem pré-preenchida.
@@ -125,22 +125,24 @@
 
       const region = document.getElementById("painArea").value;
       const duration = document.getElementById("painDuration").value;
+      const neighborhood = document.getElementById("neighborhood").value.trim();
       const shift = document.getElementById("shift").value;
 
-      if (!region || !duration || !shift) {
+      if (!region || !duration || !neighborhood || !shift) {
         event.target.reportValidity();
         return;
       }
 
       const message = [
-        "Olá! Gostaria de informações e de verificar horários para uma avaliação.",
+        "Olá! Gostaria de informações e de verificar a disponibilidade de fisioterapia domiciliar.",
         "",
         "*Pré-agendamento*",
         `• Região do desconforto: ${region}`,
         `• Há quanto tempo: ${duration}`,
+        `• Bairro/região: ${neighborhood}`,
         `• Turno de preferência: ${shift}`,
         "",
-        "Aguardo o retorno. Obrigado(a)!"
+        "Gostaria de confirmar se há atendimento disponível na minha região. Aguardo o retorno!"
       ].join("\n");
 
       window.open(whatsappUrl(message), "_blank", "noopener,noreferrer");
