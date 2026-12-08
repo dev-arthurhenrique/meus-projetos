@@ -5,7 +5,7 @@
        Exemplo: 5582999999999
     ========================================================== */
     const CLINICA = {
-      whatsapp: "5582999999999"
+      whatsapp: "5582996355177"
     };
 
     // Cria links wa.me com mensagem pré-preenchida.
